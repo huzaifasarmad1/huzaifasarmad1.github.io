@@ -38,7 +38,11 @@ function ExperienceEntry({ item, index, isLast }) {
 
         <h3 className="exp-entry__role">{item.role}</h3>
         <p className="exp-entry__company">{item.company}</p>
-        <p className="exp-entry__desc">{item.description}</p>
+        <ul className="exp-entry__desc exp-entry__list">
+          {item.highlights.map((point) => (
+            <li key={point}>{point}</li>
+          ))}
+        </ul>
       </article>
     </motion.li>
   );

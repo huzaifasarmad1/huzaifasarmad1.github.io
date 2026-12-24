@@ -63,7 +63,7 @@ export default function Contact() {
         >
           <img
             src="/developer-workspace.png"
-            alt="Full stack developer coding at his desk with multiple screens and dashboards"
+            alt="Software engineer coding at his desk with multiple screens and dashboards"
             className="w-full h-full object-cover rounded-2xl"
           />
         </motion.div>

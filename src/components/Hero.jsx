@@ -54,7 +54,7 @@ export default function Hero() {
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold drop-shadow-lg">
               <span className="gradient-text">Hello, I&apos;m</span>
               <br />
-              <span className="text-white font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl lg:whitespace-nowrap">
+              <span className="text-white font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl">
                 {personalInfo.name}
               </span>
             </h1>

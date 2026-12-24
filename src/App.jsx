@@ -8,6 +8,7 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
+import Education from './components/Education';
 import WhyWorkWithMe from './components/WhyWorkWithMe';
 import Achievements from './components/Achievements';
 import Testimonials from './components/Testimonials';
@@ -28,6 +29,7 @@ export default function App() {
         <Skills />
         <Projects />
         <Experience />
+        <Education />
         <WhyWorkWithMe />
         <Achievements />
         <Testimonials />

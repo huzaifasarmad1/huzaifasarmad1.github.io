@@ -43,7 +43,7 @@ export default function WhyWorkWithMe() {
               <span className="gradient-text block">With Me?</span>
             </h2>
             <p className="mt-5 text-gray-400 text-base sm:text-lg leading-relaxed max-w-md">
-              Partner with someone who ships quality code, builds AI-powered automations, and keeps you in the loop every step of the way.
+              Partner with someone who ships quality code, builds AI agents and automations, and keeps you in the loop every step of the way.
             </p>
 
             <div className="why-me-highlight">

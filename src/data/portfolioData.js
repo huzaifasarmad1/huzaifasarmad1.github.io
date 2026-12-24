@@ -1,12 +1,12 @@
 export const personalInfo = {
   firstName: 'Huzaifa',
   name: 'Huzaifa Sarmad',
-  title: 'Full Stack Software Engineer',
+  title: 'Software & AI Engineer',
   tagline:
-    'I turn ideas into web applications and mobile applications that are simple, effective, and built to make a real difference for users.',
+    'I build web and mobile applications, AI agents and workflow automations that are simple, effective, and make a real difference for users.',
   bioIntro:
-    'Results-driven software engineer with 5+ years of experience building and scaling web and mobile applications for startups and remote teams. At Codeswave, I take products from concept to production — designing multi-tenant platforms, deploying on AWS and GCP, and collaborating on code reviews, performance, and reliability. I care about clean architecture, honest communication, and automation that saves teams real time.',
-  email: 'huzaifasarmad3@gmail.com',
+    'Software Engineer with 5+ years of experience building production web applications and REST APIs with NestJS, Node.js, Express.js, React and Angular. I also build AI agents and workflow automations with Claude, OpenAI, RAG, n8n, Make and Zapier, and use AI coding agents in a spec-driven, test-gated workflow. Experienced in system architecture, PostgreSQL, MongoDB, multi-tenant systems and AWS/GCP deployment, delivering real estate, finance, marketplace and sports analytics products with on-site and remote teams.',
+  email: 'huzaifa8300@gmail.com',
   web3formsKey: '684be902-67b5-4e3e-bf75-f29817161c44',
   resumeUrl: '/HuzaifaSarmad_resume.pdf',
   quote: 'Success is when preparation meets opportunity.',
@@ -18,92 +18,112 @@ export const personalInfo = {
 
 export const greetings = ['Hi', 'Welcome'];
 
-export const typewriterRoles = ['Software Engineer', 'Full Stack Developer'];
+export const typewriterRoles = ['Software Engineer', 'AI Engineer', 'Automation Engineer'];
 
 export const stats = [
   { label: 'Experience', value: '5+ years' },
-  { label: 'Specialty', value: 'Full Stack Engineer' },
-  { label: 'Focus', value: 'Scalable APIs & Cloud' },
+  { label: 'Specialty', value: 'APIs & Multi-Tenant Systems' },
+  { label: 'Focus', value: 'AI Agents & Automation' },
 ];
 
 export const skillCategories = [
   {
-    title: 'Frontend',
-    skills: [
-      'Angular',
-      'React.js',
-      'Next.js',
-      'Redux',
-      'HTML/CSS/SASS',
-      'Material UI',
-      'Tailwind CSS',
-      'Kendo UI',
-      'Ant Design',
-      'Bootstrap',
-      'jQuery',
-    ],
+    title: 'AI Engineering',
+    skills: ['AI Agents', 'RAG', 'Generative AI', 'OpenAI API', 'Claude', 'MCP', 'Prompt Design', 'Cursor'],
+  },
+  {
+    title: 'Workflow Automation',
+    skills: ['n8n', 'Make.com', 'Zapier', 'GoHighLevel', 'CRM Integration'],
+  },
+  {
+    title: 'Architecture & Design',
+    skills: ['System Architecture', 'Database Design', 'API Design', 'Multi-Tenant Systems', 'Software Modularization', 'Performance Optimization'],
   },
   {
     title: 'Languages',
-    skills: ['JavaScript', 'TypeScript', 'Python'],
+    skills: ['TypeScript', 'JavaScript', 'Python', 'Go'],
   },
   {
-    title: 'Backend & Frameworks',
-    skills: ['Node.js', 'Express.js', 'NestJS'],
-  },
-  
-  {
-    title: 'Mobile (Cross-Platform)',
-    skills: ['React Native', 'Ionic.js', 'Flutter'],
+    title: 'Backend',
+    skills: ['Node.js', 'NestJS', 'Express.js', 'GraphQL', 'WebSockets', 'Apache Kafka'],
   },
   {
-    title: 'Databases',
-    skills: ['PostgreSQL', 'MongoDB', 'Redis'],
+    title: 'Frontend & Mobile',
+    skills: ['React', 'Next.js', 'Angular', 'React Native', 'Ionic'],
   },
   {
-    title: 'Third-Party Integrations',
-    skills: ['WebSockets', 'Twilio', 'Stripe', 'Firebase', 'OAuth'],
+    title: 'Data',
+    skills: ['PostgreSQL', 'MongoDB', 'Redis', 'Firebase'],
   },
   {
-    title: 'Automation & Testing',
-    skills: ['Git Flow & CI/CD', 'Postman', 'Swagger/OpenAPI', 'GoHighLevel', 'n8n', 'Make', 'Zapier'],
+    title: 'Cloud & DevOps',
+    skills: ['AWS', 'GCP', 'Docker', 'Kubernetes', 'Nginx', 'Jenkins'],
   },
   {
-    title: 'Cloud & Deployment',
-    skills: ['AWS', 'AWS Serverless/SAM', 'GCP'],
-  },
-  {
-    title: 'Containerization',
-    skills: ['Docker', 'Kubernetes'],
+    title: 'Professional Skills',
+    skills: ['Problem Solving', 'Product Strategy', 'Feature Planning', 'Code Review', 'Client Communication', 'Remote Collaboration'],
   },
 ];
 
 export const projects = [
   {
     id: 1,
-    title: 'LittleLet',
-    description: 'Web based stay reservation platform',
-    image: '/projects/little.png',
-    tech: ['Angular', 'Tailwind CSS', 'Node.js', 'MongoDB'],
-    liveUrl: 'https://littlelet.com',
+    title: 'ScoutAU',
+    location: 'Australia',
+    period: '2025 – 2026',
+    description:
+      'Basketball scouting database for agents, coaches and general managers to find, evaluate and track Australian talent across NBL, NBL1 and national-team-eligible prospects. Includes pro-grade stats, verified scouting reports, player comparisons and exportable reports.',
+    image: '',
+    tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'TypeScript'],
+    liveUrl: '',
     codeUrl: '',
   },
   {
     id: 2,
-    title: 'Lead Sniper',
-    description: 'Home Repair Lead generator App',
-    image: '/projects/leadsniper.png',
-    tech: ['React Native Expo', 'Node.js', 'MongoDB', 'Tailwind CSS'],
-    liveUrl: '#',
+    title: 'Cash Canvas',
+    location: 'France',
+    period: '2025 – 2026',
+    description:
+      'Financial management platform for tracking income, expenses, investments and debts in one place. Includes CashBot, an OpenAI-based assistant that gives users insights on their finances, shared household canvases and multi-currency support.',
+    image: '/projects/cash.png',
+    tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'TypeScript', 'OpenAI API'],
+    liveUrl: '',
     codeUrl: '',
   },
   {
     id: 3,
-    title: 'Cash Canvas',
-    description: 'AI based Finance Management App',
-    image: '/projects/cash.png',
-    tech: ['React ', 'Nest.js', 'Tailwind CSS'],
-    liveUrl: '#',
+    title: 'SwapCo',
+    location: 'Australia',
+    period: '2023 – 2024',
+    description:
+      'Mobile app where users swap goods and services, from household tools to local treatments, on a shared exchange platform.',
+    image: '',
+    tech: ['MongoDB', 'Express.js', 'React', 'Node.js'],
+    liveUrl: '',
+    codeUrl: '',
+  },
+  {
+    id: 4,
+    title: 'Remmi',
+    location: 'Australia',
+    period: '2022 – 2023',
+    description:
+      'Online real estate platform for finding homes, comparing listings and connecting buyers, sellers and renters with local agents.',
+    image: '',
+    tech: ['MongoDB', 'Express.js', 'React', 'Node.js'],
+    liveUrl: '',
+    codeUrl: '',
+  },
+  {
+    id: 5,
+    title: 'Falaya',
+    location: 'United States',
+    period: '2020 – 2021',
+    description:
+      'Flat-fee real estate brokerage and closing platform that helps sellers list on the MLS, Zillow, Realtor.com, Redfin and Trulia. Sellers manage leads, offers, tasks and documents in a mobile app with transaction support.',
+    image: '',
+    tech: ['MongoDB', 'Express.js', 'React', 'Node.js'],
+    liveUrl: '',
     codeUrl: '',
   },
 ];
@@ -112,30 +132,57 @@ export const experience = [
   {
     role: 'Software Engineer',
     company: 'Codeswave — Islamabad, Pakistan',
-    period: '02/2023 – Present',
-    description:
-      'Develop and maintain software applications using NestJS, Express.js, and React. Handle database schema design, queries, and data manipulation with PostgreSQL. Design and implement multi-tenancy features to support multiple clients and organizations, ensuring data isolation and security. Deploy applications on AWS and GCP, collaborate with the team to troubleshoot issues and optimize performance, and contribute to code reviews and the planning of new features and enhancements.',
+    period: '07/2023 – Present',
+    highlights: [
+      'Build and maintain applications with NestJS, Express.js and React, using AI coding agents in a spec-driven workflow: requirements and acceptance criteria first, agent plan reviewed, then implementation.',
+      'Build AI agents for document extraction, lead qualification and customer support, grounded in client data with Claude, OpenAI and RAG.',
+      'Automate CRM, marketing and operations workflows with n8n, Make, Zapier and GoHighLevel.',
+      'Scope agent tasks to single modules with explicit context (relevant files, interfaces, project conventions) and iterate on failing tests and review feedback.',
+      'Enforce guardrails on agents: scoped permissions, secrets kept in environment variables and out of agent context, and CI gates on unit tests, ESLint and TypeScript type checks before merge.',
+      'Design PostgreSQL schemas and multi-tenancy that keeps each client organization’s data isolated and secure.',
+      'Review every diff before merge, with focus on authentication, tenant data isolation and database migrations.',
+      'Deploy on AWS and GCP; troubleshoot and optimize performance; join code reviews and feature planning.',
+    ],
   },
   {
     role: 'API Developer',
     company: 'Xenex Media — Remote, Australia',
-    period: '06/2022 – 09/2023',
-    description:
-      'Built scalable REST API-based services with Node.js (Express) and developed interactive web interfaces using Angular (2+). Implemented database queries with MongoDB and PostgreSQL, and helped determine, recommend, and plan software modularization and database architecture through data analysis. Conducted bug fixing and enforced clean code through best practices and ESLint rules.',
+    period: '07/2022 – 06/2023',
+    highlights: [
+      'Built scalable REST APIs with Node.js and Express, and web interfaces with Angular.',
+      'Implemented MongoDB and PostgreSQL queries; planned software modularization and database architecture from data analysis.',
+      'Optimized MongoDB and PostgreSQL queries to improve API response times.',
+      'Worked with a distributed team in Australia, delivering features through code reviews and regular releases.',
+      'Documented API endpoints for frontend developers and other team members.',
+      'Fixed bugs and enforced clean, consistent code with ESLint and coding best practices.',
+    ],
   },
   {
     role: 'Junior Software Engineer',
     company: 'Hydrofarm — Rawalpindi, Pakistan',
     period: '11/2021 – 06/2022',
-    description:
-      'Developed native mobile apps with Ionic and designed mobile interfaces using Bootstrap. Built scalable REST API-based services with Node.js (Express) and MongoDB. Handled architectural design and the implementation of complex SQL/NoSQL queries across PostgreSQL, MongoDB, and Firebase.',
+    highlights: [
+      'Developed Ionic mobile apps with Bootstrap interfaces, and REST APIs with Node.js, Express and MongoDB.',
+      'Integrated mobile apps with backend APIs and Firebase services.',
+      'Designed SQL and NoSQL queries across PostgreSQL, MongoDB and Firebase.',
+      'Worked with senior engineers to deliver features and fix bugs in production apps.',
+    ],
   },
   {
     role: 'Backend Engineer (Intern)',
     company: 'Asasa Technologies — Islamabad, Pakistan',
-    period: '06/2019 – 11/2019',
-    description:
-      'Worked with Node.js frameworks to develop REST APIs and performed database operations using MongoDB. Documented APIs using Swagger/OpenAPI to ensure clear, maintainable, and well-structured service contracts.',
+    period: '06/2019 – 09/2019',
+    highlights: [
+      'Developed Node.js REST APIs with MongoDB and documented them in Swagger/OpenAPI.',
+    ],
+  },
+];
+
+export const education = [
+  {
+    degree: 'Bachelor of Software Engineering',
+    school: 'International Islamic University, Islamabad',
+    period: '2017 – 2021',
   },
 ];
 
@@ -144,59 +191,45 @@ export const testimonials = [
     quote:
       'Huzaifa is truly the best, Always helpful and prompt he is great at fixing things when stuff changes. And gets it done quickly at a fair price.',
     name: 'Steve V.',
-    avatar: '/testimonials/yash-sahu.jpg',
   },
   {
     quote:
       'Worked well with Huzaifa and communication was great throughout the whole project. Would work with him again in future and I highly recommend him.',
     name: 'Artwell K.',
-    avatar: '/testimonials/heather-forster.jpg',
-  },
-  {
-    quote:
-      'It was great working with her. She builds clean and responsive websites, pays attention to details, and always delivers quality work. She is easy to communicate with and works well with the team.',
-    name: 'Amy Jacobsan',
-    avatar: '/testimonials/amy-jacobsan.jpg',
-  },
-  {
-    quote:
-      'She is a skilled frontend developer who creates modern and user-friendly web applications. She learns quickly, solves problems effectively, and is always willing to help. I would happily work with her again on future projects.',
-    name: 'Carry Smith',
-    avatar: '/testimonials/carry-smith.jpg',
   },
 ];
 
 export const whyWorkWithMe = [
-  'Scalable, clean, and production-ready development',
-  'Advanced AI agents and business automation systems',
-  'Real-time apps & API integrations',
-  'Clear communication with regular updates',
-  'Honest timelines and transparent communication',
+  'Production-ready web applications and REST APIs',
+  'AI agents and workflow automation that replace manual work',
+  'Spec-driven development, tested and reviewed before every merge',
+  'Secure multi-tenant systems with isolated client data',
+  'Clear communication with on-site and remote teams',
 ];
 
 export const whyWorkHighlight = {
-  title: 'AI Agents',
-  text: 'Smart automation systems that save hours of manual work every week',
+  title: 'AI Agents & Automation',
+  text: 'The simplest solution that fits, from a basic automation to a full AI agent',
 };
 
 export const achievements = [
   {
-    highlight: '50+',
-    title: 'Projects Delivered',
+    highlight: '5+',
+    title: 'Years of Experience',
     description:
-      'Delivered 50+ projects across full stack development and automation with consistent 5-star feedback.',
+      'Building production web applications and REST APIs with NestJS, Node.js, Express.js, React and Angular.',
   },
   {
     highlight: 'AI',
-    title: 'Automation Systems',
+    title: 'Agents & Automation',
     description:
-      'Built AI agent and automation systems that cut manual work for clients across multiple industries.',
+      'AI agents built with Claude, OpenAI and RAG, and workflow automation with n8n, Make, Zapier and GoHighLevel.',
   },
   {
-    highlight: 'Weekly',
-    title: 'Workflow Automation',
+    highlight: '4',
+    title: 'Product Domains',
     description:
-      'Automated lead generation, customer communication, and operational workflows, saving clients hours of manual work every week.',
+      'Delivered real estate, finance, marketplace and sports analytics products with on-site and remote teams.',
   },
 ];
 
@@ -206,12 +239,14 @@ export const navLinks = [
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
   { id: 'experience', label: 'Experience' },
+  { id: 'education', label: 'Education' },
   { id: 'contact', label: 'Contact' },
 ];
 
 export const serviceOptions = [
   'Web Development',
   'Mobile Application',
-  'Automation (n8n, Make.com, GHL)',
+  'AI Agents',
+  'Workflow Automation',
   'Others',
 ];

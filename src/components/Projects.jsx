@@ -176,7 +176,10 @@ export default function Projects() {
                   <span className="text-[#1cd8d2] font-mono text-sm mb-2">
                     {String(index + 1).padStart(2, '0')} / {String(count).padStart(2, '0')}
                   </span>
-                  <h3 className="text-3xl font-bold text-white mb-3">{current.title}</h3>
+                  <h3 className="text-3xl font-bold text-white mb-2">{current.title}</h3>
+                  <p className="text-sm text-gray-400 mb-3">
+                    {current.location} · {current.period}
+                  </p>
                   <p className="text-gray-300 leading-relaxed mb-5">{current.description}</p>
 
                   {current.tech?.length > 0 && (
