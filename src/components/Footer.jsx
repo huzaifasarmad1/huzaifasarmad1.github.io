@@ -9,14 +9,14 @@ export default function Footer() {
     <footer className="relative bg-black text-white pt-20 pb-16 overflow-hidden">
       <ParticleCanvas />
       <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-        <motion.h1
+        <motion.p
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="text-5xl sm:text-7xl font-bold gradient-text mb-6"
         >
           {personalInfo.name}
-        </motion.h1>
+        </motion.p>
         <motion.p
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}

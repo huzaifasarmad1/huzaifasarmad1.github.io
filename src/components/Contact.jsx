@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { HiMail } from 'react-icons/hi';
+import { HiChevronDown, HiMail } from 'react-icons/hi';
 import { personalInfo, serviceOptions } from '../data/portfolioData';
 import ParticleCanvas from './ParticleCanvas';
 
@@ -62,7 +62,8 @@ export default function Contact() {
           className="flex justify-center h-full"
         >
           <img
-            src="/developer-workspace.png"
+            src="/developer-workspace.webp"
+            loading="lazy"
             alt="Software engineer coding at his desk with multiple screens and dashboards"
             className="w-full h-full object-cover rounded-2xl"
           />
@@ -120,17 +121,23 @@ export default function Contact() {
 
           <label className="flex flex-col gap-2 text-sm text-gray-300">
             Service Needed *
-            <select
-              name="service"
-              value={form.service}
-              onChange={handleChange}
-              required
-              className="px-4 py-3 rounded-lg bg-black/30 border border-white/10 text-white focus:border-[#1cd8d2] focus:outline-none transition"
-            >
-              {serviceOptions.map((opt) => (
-                <option key={opt} value={opt} className="bg-black text-white">{opt}</option>
-              ))}
-            </select>
+            <div className="relative">
+              <select
+                name="service"
+                value={form.service}
+                onChange={handleChange}
+                required
+                className="w-full appearance-none cursor-pointer pl-4 pr-12 py-3 rounded-lg bg-black/30 border border-white/10 text-white focus:border-[#1cd8d2] focus:outline-none transition"
+              >
+                {serviceOptions.map((opt) => (
+                  <option key={opt} value={opt} className="bg-black text-white">{opt}</option>
+                ))}
+              </select>
+              <HiChevronDown
+                aria-hidden="true"
+                className="absolute right-4 top-1/2 -translate-y-1/2 text-xl text-[#1cd8d2] pointer-events-none"
+              />
+            </div>
           </label>
 
           <label className="flex flex-col gap-2 text-sm text-gray-300">

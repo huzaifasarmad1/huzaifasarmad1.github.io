@@ -16,8 +16,6 @@ export const personalInfo = {
 
 };
 
-export const greetings = ['Hi', 'Welcome'];
-
 export const typewriterRoles = ['Software Engineer', 'AI Engineer', 'Automation Engineer'];
 
 export const stats = [
@@ -171,7 +169,7 @@ export const experience = [
   {
     role: 'Backend Engineer (Intern)',
     company: 'Asasa Technologies — Islamabad, Pakistan',
-    period: '06/2019 – 09/2019',
+    period: '06/2019 – 11/2019',
     highlights: [
       'Developed Node.js REST APIs with MongoDB and documented them in Swagger/OpenAPI.',
     ],
@@ -191,11 +189,24 @@ export const testimonials = [
     quote:
       'Huzaifa is truly the best, Always helpful and prompt he is great at fixing things when stuff changes. And gets it done quickly at a fair price.',
     name: 'Steve V.',
+    role: 'London, GB · Systems & ongoing support',
   },
   {
     quote:
       'Worked well with Huzaifa and communication was great throughout the whole project. Would work with him again in future and I highly recommend him.',
     name: 'Artwell K.',
+    role: 'Huddersfield, GB · Product engineering',
+  },
+  {
+    quote:
+      'Hired Huzaifa for a 2-part project, first part is complete with no issues whatsoever. Great communication and kept me updated throughout. Would recommend & use again! Looking forward to a seamless and impressive second part of the project.',
+    name: 'Corrine J.',
+    role: 'Luton, GB · Multi-phase product build',
+  },
+  {
+    quote: 'Excellent work - will use again',
+    name: 'Nicholas S.',
+    role: 'Palmers Green, GB · Website feature delivery',
   },
 ];
 

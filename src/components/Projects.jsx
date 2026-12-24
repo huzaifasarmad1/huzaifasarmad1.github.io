@@ -228,7 +228,7 @@ export default function Projects() {
             type="button"
             onClick={() => paginate(-1)}
             aria-label="Previous project"
-            className="absolute left-3 top-1/2 -translate-y-1/2 md:-left-5 w-11 h-11 flex items-center justify-center rounded-full bg-black/60 border border-white/15 text-white text-2xl hover:bg-[#1cd8d2] hover:text-black transition"
+            className="absolute left-3 top-[calc((100vw-3rem)/3)] md:top-1/2 -translate-y-1/2 md:-left-5 w-11 h-11 flex items-center justify-center rounded-full bg-black/60 border border-white/15 text-white text-2xl hover:bg-[#1cd8d2] hover:text-black transition"
           >
             <HiChevronLeft />
           </button>
@@ -236,23 +236,28 @@ export default function Projects() {
             type="button"
             onClick={() => paginate(1)}
             aria-label="Next project"
-            className="absolute right-3 top-1/2 -translate-y-1/2 md:-right-5 w-11 h-11 flex items-center justify-center rounded-full bg-black/60 border border-white/15 text-white text-2xl hover:bg-[#1cd8d2] hover:text-black transition"
+            className="absolute right-3 top-[calc((100vw-3rem)/3)] md:top-1/2 -translate-y-1/2 md:-right-5 w-11 h-11 flex items-center justify-center rounded-full bg-black/60 border border-white/15 text-white text-2xl hover:bg-[#1cd8d2] hover:text-black transition"
           >
             <HiChevronRight />
           </button>
         </div>
 
-        <div className="flex items-center gap-3 mt-8">
+        <div className="flex items-center mt-4">
           {projects.map((p, i) => (
             <button
               key={p.id}
               type="button"
               onClick={() => goTo(i)}
               aria-label={`Go to project ${i + 1}`}
-              className={`h-2.5 rounded-full transition-all duration-300 ${
-                i === index ? 'w-8 gradient-btn' : 'w-2.5 bg-white/25 hover:bg-white/50'
-              }`}
-            />
+              aria-current={i === index ? 'true' : undefined}
+              className="group/dot h-11 px-3 flex items-center"
+            >
+              <span
+                className={`h-2.5 rounded-full transition-all duration-300 ${
+                  i === index ? 'w-8 gradient-btn' : 'w-2.5 bg-white/25 group-hover/dot:bg-white/50'
+                }`}
+              />
+            </button>
           ))}
         </div>
       </div>

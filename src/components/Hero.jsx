@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { FaGithub, FaLinkedinIn, FaTwitter, FaYoutube, FaInstagram } from 'react-icons/fa';
 import { personalInfo, typewriterRoles } from '../data/portfolioData';
 import ParticleCanvas from './ParticleCanvas';
 import GradientOrbs from './GradientOrbs';
@@ -20,18 +19,15 @@ export default function Hero() {
       timeout = setTimeout(() => setDeleting(true), 2000);
     } else if (deleting && displayText.length > 0) {
       timeout = setTimeout(() => setDisplayText(current.slice(0, displayText.length - 1)), 40);
-    } else if (deleting && displayText.length === 0) {
-      setDeleting(false);
-      setRoleIndex((i) => (i + 1) % typewriterRoles.length);
+    } else {
+      timeout = setTimeout(() => {
+        setDeleting(false);
+        setRoleIndex((i) => (i + 1) % typewriterRoles.length);
+      }, 40);
     }
 
     return () => clearTimeout(timeout);
   }, [displayText, deleting, roleIndex]);
-
-  const socials = [
-    { href: personalInfo.linkedin, icon: FaLinkedinIn, label: 'LinkedIn' },
-    { href: personalInfo.github, icon: FaGithub, label: 'GitHub' },
-  ];
 
   return (
     <section id="home" className="section min-h-screen">
@@ -79,22 +75,6 @@ export default function Hero() {
                 My Resume
               </a>
             </div>
-
-            {/* <div className="mt-10 flex gap-5 text-2xl md:text-3xl justify-center lg:justify-start">
-              {socials.map(({ href, icon: Icon, label }) => (
-                <motion.a
-                  key={label}
-                  href={href}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={label}
-                  className="text-gray-300 hover:text-[#1cd8d2] transition"
-                  whileHover={{ scale: 1.2, y: -3 }}
-                >
-                  <Icon />
-                </motion.a>
-              ))}
-            </div> */}
           </motion.div>
         </div>
 
@@ -117,7 +97,7 @@ export default function Hero() {
             }}
           />
           <img
-            src="/avator.png"
+            src="/avatar.webp"
             alt={`${personalInfo.name} avatar`}
             className="absolute top-1/2 -translate-y-1/2 object-contain select-none pointer-events-none animate-float"
             style={{ right: -30, width: 'min(45vw, 780px)', maxHeight: '90vh' }}

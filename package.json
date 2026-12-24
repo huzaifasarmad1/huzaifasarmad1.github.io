@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-"homepage": "https://huzaifasarmad.github.io",
+  "homepage": "https://huzaifasarmad1.github.io",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

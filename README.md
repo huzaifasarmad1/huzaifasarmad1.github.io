@@ -1,45 +1,39 @@
-# Gaurav Portfolio Clone
+# Huzaifa Sarmad | Portfolio
 
-A React clone of [gauravbits.in](https://gauravbits.in/) — a professional full-stack developer portfolio with animations, dark theme, and modern UI.
+Personal portfolio of Huzaifa Sarmad, Software & AI Engineer.
 
-## Features
+**Live site:** https://huzaifasarmad1.github.io/
 
-- **Preloader** — greeting animation (Salam, Hello, Hola…)
-- **Custom cursor** — pink/blue glow trail
-- **Hero** — particle canvas, typewriter roles, gradient orbs, avatar
-- **About** — profile card, stats, bio
-- **Skills** — infinite marquee with tech icons
-- **Projects** — featured work cards
-- **Experience** — scrolling cards + timeline
-- **Testimonials** — reverse marquee carousel
-- **Contact** — form with service dropdown
-- **Music player** — floating play button (UI only)
+## Tech stack
 
-## Quick Start
+- React 19 and Vite 8
+- Tailwind CSS 4
+- Framer Motion
+- React Icons
+
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173)
+## Edit the content
 
-## Customize
+Text, skills, projects, experience, education and reviews are all in `src/data/portfolioData.js`.
+Images and the resume PDF are in `public/`.
 
-Edit `src/data/portfolioData.js` to change name, bio, skills, projects, experience, and social links.
+## Publish
 
-Replace `public/avatar.svg` and `public/profile.svg` with your own images.
-
-## Build
+Work on the `new-theme` branch, push it, then run:
 
 ```bash
-npm run build
-npm run preview
+npm run deploy
 ```
 
-## Tech Stack
+This builds the site and updates the `git-deployment` branch, which GitHub Pages serves.
+That branch holds only built files, so don't commit to it or merge it by hand.
 
-- React 19 + Vite 8
-- Tailwind CSS 4
-- Framer Motion
-- React Icons (Simple Icons)
+## Credits
+
+Design inspired by [gauravbits.in](https://gauravbits.in/).
