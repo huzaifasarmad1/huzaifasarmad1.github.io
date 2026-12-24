@@ -164,12 +164,14 @@ export default function Projects() {
                 transition={{ duration: 0.4, ease: 'easeInOut' }}
                 className="grid grid-cols-1 md:grid-cols-2"
               >
-                <div className="aspect-[16/10] md:aspect-auto md:h-full overflow-hidden">
-                  <ProjectImage
-                    src={current.image}
-                    title={current.title}
-                    onOpen={() => setLightboxOpen(true)}
-                  />
+                <div className="flex items-center">
+                  <div className="aspect-[3/2] w-full overflow-hidden">
+                    <ProjectImage
+                      src={current.image}
+                      title={current.title}
+                      onOpen={() => setLightboxOpen(true)}
+                    />
+                  </div>
                 </div>
 
                 <div className="flex flex-col justify-center p-8 md:p-10">

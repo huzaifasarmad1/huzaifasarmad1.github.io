@@ -73,9 +73,9 @@ export const projects = [
     period: '2025 – 2026',
     description:
       'Basketball scouting database for agents, coaches and general managers to find, evaluate and track Australian talent across NBL, NBL1 and national-team-eligible prospects. Includes pro-grade stats, verified scouting reports, player comparisons and exportable reports.',
-    image: '',
+    image: '/projects/scoutau.jpg',
     tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'TypeScript'],
-    liveUrl: '',
+    liveUrl: 'https://scoutau.com.au/',
     codeUrl: '',
   },
   {
@@ -85,9 +85,9 @@ export const projects = [
     period: '2025 – 2026',
     description:
       'Financial management platform for tracking income, expenses, investments and debts in one place. Includes CashBot, an OpenAI-based assistant that gives users insights on their finances, shared household canvases and multi-currency support.',
-    image: '/projects/cash.png',
+    image: '/projects/cashcanvas.jpg',
     tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'TypeScript', 'OpenAI API'],
-    liveUrl: '',
+    liveUrl: 'https://www.mycashcanvas.com/',
     codeUrl: '',
   },
   {
@@ -97,9 +97,9 @@ export const projects = [
     period: '2023 – 2024',
     description:
       'Mobile app where users swap goods and services, from household tools to local treatments, on a shared exchange platform.',
-    image: '',
+    image: '/projects/swapco.jpg',
     tech: ['MongoDB', 'Express.js', 'React', 'Node.js'],
-    liveUrl: '',
+    liveUrl: 'https://swapco.com.au/',
     codeUrl: '',
   },
   {
@@ -109,9 +109,9 @@ export const projects = [
     period: '2022 – 2023',
     description:
       'Online real estate platform for finding homes, comparing listings and connecting buyers, sellers and renters with local agents.',
-    image: '',
+    image: '/projects/remmi.jpg',
     tech: ['MongoDB', 'Express.js', 'React', 'Node.js'],
-    liveUrl: '',
+    liveUrl: 'https://remmi.com.au/',
     codeUrl: '',
   },
   {
@@ -121,9 +121,9 @@ export const projects = [
     period: '2020 – 2021',
     description:
       'Flat-fee real estate brokerage and closing platform that helps sellers list on the MLS, Zillow, Realtor.com, Redfin and Trulia. Sellers manage leads, offers, tasks and documents in a mobile app with transaction support.',
-    image: '',
+    image: '/projects/falaya.jpg',
     tech: ['MongoDB', 'Express.js', 'React', 'Node.js'],
-    liveUrl: '',
+    liveUrl: 'https://falaya.com/',
     codeUrl: '',
   },
 ];
