@@ -1,11 +1,11 @@
 export const personalInfo = {
   firstName: 'Huzaifa',
   name: 'Huzaifa Sarmad',
-  title: 'Software & AI Engineer',
+  title: 'Software Engineer',
   tagline:
-    'I build web and mobile applications, AI agents and workflow automations that are simple, effective, and make a real difference for users.',
+    'I build production web applications and REST APIs with NestJS, Node.js, Express.js, React and Angular.',
   bioIntro:
-    'Software Engineer with 5+ years of experience building production web applications and REST APIs with NestJS, Node.js, Express.js, React and Angular. I also build AI agents and workflow automations with Claude, OpenAI, RAG, n8n, Make and Zapier, and use AI coding agents in a spec-driven, test-gated workflow. Experienced in system architecture, PostgreSQL, MongoDB, multi-tenant systems and AWS/GCP deployment, delivering real estate, finance, marketplace and sports analytics products with on-site and remote teams.',
+    'Software Engineer with 4+ years of experience building production web applications and REST APIs with NestJS, Node.js, Express.js, React and Angular. Works with AI coding agents in a spec-driven, test-gated workflow. Experienced in PostgreSQL, MongoDB, multi-tenant systems, event-driven and background processing with Kafka and BullMQ, and AWS/GCP deployment, delivering real estate, finance, marketplace and sports analytics products with on-site and remote teams. Applies Domain-Driven Design, TDD and proven design patterns to build data models that hold up as a product grows.',
   email: 'huzaifa8300@gmail.com',
   web3formsKey: '684be902-67b5-4e3e-bf75-f29817161c44',
   resumeUrl: '/HuzaifaSarmad_resume.pdf',
@@ -16,34 +16,26 @@ export const personalInfo = {
 
 };
 
-export const typewriterRoles = ['Software Engineer', 'AI Engineer', 'Automation Engineer'];
+export const typewriterRoles = ['Software Engineer', 'API Developer'];
 
 export const stats = [
-  { label: 'Experience', value: '5+ years' },
+  { label: 'Experience', value: '4+ years' },
   { label: 'Specialty', value: 'APIs & Multi-Tenant Systems' },
-  { label: 'Focus', value: 'AI Agents & Automation' },
+  { label: 'Focus', value: 'Event-Driven Architecture' },
 ];
 
 export const skillCategories = [
   {
-    title: 'AI Engineering',
-    skills: ['AI Agents', 'RAG', 'Generative AI', 'OpenAI API', 'Claude', 'MCP', 'Prompt Design', 'Cursor'],
-  },
-  {
-    title: 'Workflow Automation',
-    skills: ['n8n', 'Make.com', 'Zapier', 'GoHighLevel', 'CRM Integration'],
-  },
-  {
-    title: 'Architecture & Design',
-    skills: ['System Architecture', 'Database Design', 'API Design', 'Multi-Tenant Systems', 'Software Modularization', 'Performance Optimization'],
-  },
-  {
     title: 'Languages',
-    skills: ['TypeScript', 'JavaScript', 'Python', 'Go'],
+    skills: ['TypeScript', 'JavaScript', 'Python', 'Go', 'SQL'],
+  },
+  {
+    title: 'AI & LLMs',
+    skills: ['OpenAI API', 'Claude', 'Cursor', 'MCP', 'Prompt Design', 'AGENTS.md', 'Agent Skills', 'AI-Assisted Code Review'],
   },
   {
     title: 'Backend',
-    skills: ['Node.js', 'NestJS', 'Express.js', 'GraphQL', 'WebSockets', 'Apache Kafka'],
+    skills: ['Node.js', 'NestJS', 'Express.js', 'GraphQL', 'REST', 'WebSockets', 'Server-Sent Events', 'Apache Kafka', 'BullMQ'],
   },
   {
     title: 'Frontend & Mobile',
@@ -51,15 +43,23 @@ export const skillCategories = [
   },
   {
     title: 'Data',
-    skills: ['PostgreSQL', 'MongoDB', 'Redis', 'Firebase'],
+    skills: ['PostgreSQL', 'MongoDB', 'Redis', 'Firebase', 'ClickHouse'],
+  },
+  {
+    title: 'Architecture',
+    skills: ['System Design', 'Distributed Systems', 'Event-Driven Architecture', 'Multi-Tenant Architecture', 'Background Job Processing', 'Real-Time Features'],
+  },
+  {
+    title: 'Practices',
+    skills: ['Domain-Driven Design', 'TDD', 'Extreme Programming', 'Railway-Oriented Programming'],
+  },
+  {
+    title: 'Design Patterns',
+    skills: ['Specification', 'Strategy', 'Observer', 'Factory', 'Repository', 'Outbox'],
   },
   {
     title: 'Cloud & DevOps',
-    skills: ['AWS', 'GCP', 'Docker', 'Kubernetes', 'Nginx', 'Jenkins'],
-  },
-  {
-    title: 'Professional Skills',
-    skills: ['Problem Solving', 'Product Strategy', 'Feature Planning', 'Code Review', 'Client Communication', 'Remote Collaboration'],
+    skills: ['AWS', 'GCP', 'Docker', 'Kubernetes', 'Nginx', 'Jenkins', 'CI/CD'],
   },
 ];
 
@@ -133,8 +133,6 @@ export const experience = [
     period: '07/2023 – Present',
     highlights: [
       'Build and maintain applications with NestJS, Express.js and React, using AI coding agents in a spec-driven workflow: requirements and acceptance criteria first, agent plan reviewed, then implementation.',
-      'Build AI agents for document extraction, lead qualification and customer support, grounded in client data with Claude, OpenAI and RAG.',
-      'Automate CRM, marketing and operations workflows with n8n, Make, Zapier and GoHighLevel.',
       'Scope agent tasks to single modules with explicit context (relevant files, interfaces, project conventions) and iterate on failing tests and review feedback.',
       'Enforce guardrails on agents: scoped permissions, secrets kept in environment variables and out of agent context, and CI gates on unit tests, ESLint and TypeScript type checks before merge.',
       'Design PostgreSQL schemas and multi-tenancy that keeps each client organization’s data isolated and secure.',
@@ -145,7 +143,7 @@ export const experience = [
   {
     role: 'API Developer',
     company: 'Xenex Media — Remote, Australia',
-    period: '07/2022 – 06/2023',
+    period: '07/2022 – 07/2023',
     highlights: [
       'Built scalable REST APIs with Node.js and Express, and web interfaces with Angular.',
       'Implemented MongoDB and PostgreSQL queries; planned software modularization and database architecture from data analysis.',
@@ -211,30 +209,30 @@ export const testimonials = [
 ];
 
 export const whyWorkWithMe = [
-  'Production-ready web applications and REST APIs',
-  'AI agents and workflow automation that replace manual work',
+  'Production web applications and REST APIs',
   'Spec-driven development, tested and reviewed before every merge',
   'Secure multi-tenant systems with isolated client data',
-  'Clear communication with on-site and remote teams',
+  'Event-driven and background processing with Kafka and BullMQ',
+  'Experience delivering with on-site and remote teams',
 ];
 
 export const whyWorkHighlight = {
-  title: 'AI Agents & Automation',
-  text: 'The simplest solution that fits, from a basic automation to a full AI agent',
+  title: 'Built to last',
+  text: 'Domain-Driven Design, TDD and proven design patterns, for data models that hold up as a product grows',
 };
 
 export const achievements = [
   {
-    highlight: '5+',
+    highlight: '4+',
     title: 'Years of Experience',
     description:
       'Building production web applications and REST APIs with NestJS, Node.js, Express.js, React and Angular.',
   },
   {
-    highlight: 'AI',
-    title: 'Agents & Automation',
+    highlight: '5',
+    title: 'Featured Products',
     description:
-      'AI agents built with Claude, OpenAI and RAG, and workflow automation with n8n, Make, Zapier and GoHighLevel.',
+      'ScoutAU, Cash Canvas, SwapCo, Remmi and Falaya, for Australia, France and the United States.',
   },
   {
     highlight: '4',
@@ -256,8 +254,7 @@ export const navLinks = [
 
 export const serviceOptions = [
   'Web Development',
+  'API Development',
   'Mobile Application',
-  'AI Agents',
-  'Workflow Automation',
   'Others',
 ];

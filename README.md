@@ -1,6 +1,6 @@
 # Huzaifa Sarmad | Portfolio
 
-Personal portfolio of Huzaifa Sarmad, Software & AI Engineer.
+Personal portfolio of Huzaifa Sarmad, Software Engineer.
 
 **Live site:** https://huzaifasarmad1.github.io/
 

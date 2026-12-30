@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion';
-import { FaProjectDiagram, FaRobot, FaBolt } from 'react-icons/fa';
+import { FaBriefcase, FaProjectDiagram, FaLayerGroup } from 'react-icons/fa';
 import { achievements } from '../data/portfolioData';
 import ParticleCanvas from './ParticleCanvas';
 
-const icons = [FaProjectDiagram, FaRobot, FaBolt];
+const icons = [FaBriefcase, FaProjectDiagram, FaLayerGroup];
 
 const containerVariants = {
   hidden: {},

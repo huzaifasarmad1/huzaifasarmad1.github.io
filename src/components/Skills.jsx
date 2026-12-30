@@ -7,9 +7,9 @@ import {
   FaDesktop,
   FaDatabase,
   FaCloud,
-  FaCogs,
   FaSitemap,
-  FaLightbulb,
+  FaClipboardCheck,
+  FaPuzzlePiece,
 } from 'react-icons/fa';
 import { skillCategories } from '../data/portfolioData';
 import { SkillIcon } from '../utils/skillIcons';
@@ -17,10 +17,10 @@ import ParticleCanvas from './ParticleCanvas';
 
 const categoryIcons = {
   Languages: FaCode,
-  'AI Engineering': FaRobot,
-  'Workflow Automation': FaCogs,
-  'Architecture & Design': FaSitemap,
-  'Professional Skills': FaLightbulb,
+  'AI & LLMs': FaRobot,
+  Architecture: FaSitemap,
+  Practices: FaClipboardCheck,
+  'Design Patterns': FaPuzzlePiece,
   Backend: FaServer,
   'Frontend & Mobile': FaDesktop,
   Data: FaDatabase,
@@ -69,7 +69,7 @@ export default function Skills() {
           <span className="exp-label">Tech Stack & Expertise</span>
           <h2 className="text-4xl sm:text-5xl font-bold gradient-text mt-3">Skills</h2>
           <p className="mt-4 text-gray-400 text-base sm:text-lg">
-            Explore my toolkit by category — from AI and automation to architecture, backend and cloud.
+            Explore my toolkit by category — from languages and backend to architecture, practices and cloud.
           </p>
         </motion.div>
 

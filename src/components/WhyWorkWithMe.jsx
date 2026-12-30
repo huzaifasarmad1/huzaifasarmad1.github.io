@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion';
-import { FaRocket, FaRobot, FaBolt, FaComments, FaShieldAlt } from 'react-icons/fa';
+import { FaRocket, FaClipboardCheck, FaShieldAlt, FaBolt, FaComments, FaLayerGroup } from 'react-icons/fa';
 import { whyWorkWithMe, whyWorkHighlight } from '../data/portfolioData';
 import GradientOrbs from './GradientOrbs';
 import ParticleCanvas from './ParticleCanvas';
 
-const icons = [FaRocket, FaRobot, FaBolt, FaComments, FaShieldAlt];
+const icons = [FaRocket, FaClipboardCheck, FaShieldAlt, FaBolt, FaComments];
 
 const listVariants = {
   hidden: {},
@@ -43,12 +43,12 @@ export default function WhyWorkWithMe() {
               <span className="gradient-text block">With Me?</span>
             </h2>
             <p className="mt-5 text-gray-400 text-base sm:text-lg leading-relaxed max-w-md">
-              Partner with someone who ships quality code, builds AI agents and automations, and keeps you in the loop every step of the way.
+              Work with an engineer who starts from clear requirements, tests the code and reviews every change before it is merged.
             </p>
 
             <div className="why-me-highlight">
               <span className="why-me-highlight__icon" aria-hidden="true">
-                <FaRobot />
+                <FaLayerGroup />
               </span>
               <div>
                 <span className="why-me-highlight__title">{whyWorkHighlight.title}</span>
