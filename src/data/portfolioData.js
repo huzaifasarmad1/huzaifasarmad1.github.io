@@ -167,7 +167,7 @@ export const experience = [
   {
     role: 'Backend Engineer (Intern)',
     company: 'Asasa Technologies — Islamabad, Pakistan',
-    period: '06/2019 – 11/2019',
+    period: '06/2019 – 09/2019',
     highlights: [
       'Developed Node.js REST APIs with MongoDB and documented them in Swagger/OpenAPI.',
     ],
